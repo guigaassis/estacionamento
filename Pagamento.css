@@ -1,0 +1,420 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#34393E;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* ==========================
+        MENU LATERAL
+========================== */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:95px;
+    height:100vh;
+    background:#252A2F;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:25px;
+    border-right:1px solid #3d4349;
+}
+
+.logo{
+    width:55px;
+    height:55px;
+    background:#FFC107;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:45px;
+    font-size:28px;
+    color:#1f1f1f;
+}
+
+.sidebar .menu-btn{
+
+    width:72px;
+    height:72px;
+    margin-bottom:15px;
+
+    border:none;
+    background:transparent;
+    color:#b8b8b8;
+
+    cursor:pointer;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    transition:.25s;
+}
+
+.sidebar .menu-btn i{
+
+    font-size:22px;
+    margin-bottom:8px;
+
+}
+
+.sidebar .menu-btn:hover{
+
+    background:#30363C;
+    color:#fff;
+
+}
+.sidebar .active{
+
+    background:#FFC107;
+    color:#1b1b1b;
+    font-weight:bold;
+
+}
+
+/* ==========================
+        CONTEÚDO
+========================== */
+
+.conteudo{
+    margin-left:130px;
+    padding:40px;
+}
+
+.titulo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.numero{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#FFC107;
+    color:#1b1b1b;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-weight:bold;
+    font-size:18px;
+}
+
+.titulo h2{
+    font-size:34px;
+    font-weight:600;
+}
+
+.principal{
+    display:flex;
+    gap:35px;
+    align-items:flex-start;
+}
+
+/* ==========================
+        CARD PAGAMENTO
+========================== */
+
+.card{
+
+    width:700px;
+
+    background:#24282D;
+
+    border-radius:18px;
+
+    padding:28px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+.card h3{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-size:24px;
+
+    font-weight:600;
+
+}
+
+.opcao{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:#31363C;
+
+    border:2px solid transparent;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    transition:.25s;
+
+}
+
+.opcao:hover{
+
+    border-color:#FFC107;
+
+    transform:translateY(-2px);
+
+}
+
+.opcao input{
+
+    width:20px;
+
+    height:20px;
+
+    accent-color:#FFC107;
+
+}
+
+.icone{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+    background:#252A2F;
+
+}
+
+.pix{
+    color:#22d3c5;
+}
+
+.credito{
+    color:#4C8DFF;
+}
+
+.debito{
+    color:#5fd47f;
+}
+
+.opcao h4{
+
+    font-size:19px;
+
+    margin-bottom:6px;
+
+}
+
+.opcao p{
+
+    color:#B7BEC6;
+
+    font-size:14px;
+
+}
+
+/* ==========================
+        RESUMO DA RESERVA
+========================== */
+
+.resumo{
+    width:320px;
+    background:#24282D;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+}
+
+.resumo h3{
+    text-align:center;
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.vaga{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.numero-vaga{
+    font-size:70px;
+    font-weight:bold;
+    color:#FFC107;
+    display:block;
+    line-height:1;
+}
+
+.vaga p{
+    color:#d4d4d4;
+    font-size:15px;
+    margin-top:5px;
+    letter-spacing:2px;
+}
+
+.resumo hr{
+    border:none;
+    border-top:1px solid #4a4f55;
+    margin:20px 0;
+}
+
+.info p{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#d4d4d4;
+    margin:12px 0;
+    font-size:15px;
+}
+
+.info i{
+    color:#FFC107;
+    width:20px;
+}
+
+.preco p{
+    display:flex;
+    justify-content:space-between;
+    margin:12px 0;
+    color:#d4d4d4;
+}
+
+.preco span{
+    color:#fff;
+    font-weight:600;
+}
+
+.total{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.total span{
+    color:#FFC107;
+}
+
+/* ==========================
+        BOTÃO ATENDENTE
+========================== */
+
+.atendente{
+    position:fixed;
+    left:25px;
+    bottom:25px;
+    width:150px;
+    height:48px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#111;
+    font-weight:700;
+    cursor:pointer;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.35);
+
+    transition:.25s;
+}
+
+.atendente:hover{
+    background:#FFC107;
+    transform:translateY(-3px);
+}
+
+.atendente i{
+    font-size:17px;
+}
+
+/* ==========================
+        RESPONSIVO
+========================== */
+
+@media(max-width:1200px){
+
+    body{
+        overflow:auto;
+    }
+
+    .principal{
+        flex-direction:column;
+    }
+
+    .card,
+    .resumo{
+        width:100%;
+    }
+
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+        flex-direction:row;
+        justify-content:center;
+        padding:15px;
+        border:none;
+    }
+
+    .logo{
+        display:none;
+    }
+
+    .sidebar button{
+        width:90px;
+        height:70px;
+        margin:0 5px;
+    }
+
+    .conteudo{
+        margin:20px;
+        padding:20px;
+    }
+
+    .atendente{
+        position:relative;
+        left:0;
+        bottom:0;
+        margin:30px auto;
+    }
+}

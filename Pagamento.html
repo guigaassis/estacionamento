@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento</title>
+
+    <link rel="stylesheet" href="Pagamento.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- MENU LATERAL -->
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-square-parking"></i>
+    </div>
+
+    <a href="index.html" class="menu-btn active">
+    <i class="fa-solid fa-house"></i>
+    <span>Home</span>
+</a>
+
+<a href="perfil.html" class="menu-btn">
+    <i class="fa-solid fa-user"></i>
+    <span>Perfil</span>
+</a>
+
+<a href="./ReservarVaga.html" class="menu-btn">
+    <i class="fa-solid fa-square-parking"></i>
+    <span>Voltar</span>
+</a>
+
+</div>
+
+
+<!-- CONTEÚDO -->
+
+<div class="conteudo">
+
+    <!-- PASSO -->
+
+    <div class="titulo">
+
+        <div class="numero">
+            3
+        </div>
+
+        <h2>Pagamento</h2>
+
+    </div>
+
+
+    <div class="principal">
+
+        <!-- PAGAMENTO -->
+
+        <div class="card">
+
+            <h3>Forma de pagamento</h3>
+
+            <div class="opcao">
+
+                <input type="radio" name="pag">
+
+                <div class="icone pix">
+                    <i class="fa-solid fa-qrcode"></i>
+                </div>
+
+                <div>
+
+                    <h4>PIX</h4>
+
+                    <p>Pagamento instantâneo</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="opcao">
+
+                <input type="radio" name="pag">
+
+                <div class="icone credito">
+                    <i class="fa-regular fa-credit-card"></i>
+                </div>
+
+                <div>
+
+                    <h4>Cartão de crédito</h4>
+
+                    <p>Pague em até 12x</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="opcao">
+
+                <input type="radio" name="pag">
+
+                <div class="icone debito">
+                    <i class="fa-solid fa-money-check-dollar"></i>
+                </div>
+
+                <div>
+
+                    <h4>Cartão de débito</h4>
+
+                    <p>Pagamento à vista</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RESUMO -->
+
+        <div class="resumo">
+
+            <h3>Resumo da reserva</h3>
+
+            <div class="vaga">
+
+                <span class="numero-vaga">
+                    25
+                </span>
+
+                <p>SETOR A</p>
+
+            </div>
+
+            <hr>
+
+            <div class="info">
+
+                <p>
+                    <i class="fa-regular fa-calendar"></i>
+                    30/05/2026
+                </p>
+
+                <p>
+                    <i class="fa-regular fa-clock"></i>
+                    12:00
+                </p>
+
+                <p>
+                    <i class="fa-regular fa-hourglass-half"></i>
+                    3h
+                </p>
+
+            </div>
+
+            <hr>
+
+            <div class="preco">
+
+                <p>
+                    Subtotal
+                    <span>R$ 12,00</span>
+                </p>
+
+                <p>
+                    Taxa
+                    <span>R$ 2,00</span>
+                </p>
+
+            </div>
+
+            <hr>
+
+            <div class="total">
+
+                <strong>Total</strong>
+
+                <span>R$ 14,00</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<button class="atendente">
+
+    <i class="fa-solid fa-user"></i>
+
+    ATENDENTE
+
+</button>
+
+</body>
+</html>

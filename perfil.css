@@ -1,0 +1,786 @@
+/* ===========================
+        RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+body{
+    display:flex;
+    background:#373C41;
+    color:#FFF;
+    overflow:hidden;
+}
+
+/* ===========================
+        SIDEBAR
+=========================== */
+
+.sidebar{
+
+    width:95px;
+    height:100vh;
+
+    background:#262B30;
+
+    border-right:1px solid #3D4247;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    padding-top:25px;
+
+}
+
+.logo{
+
+    width:58px;
+    height:58px;
+
+    background:#FFC400;
+
+    border-radius:16px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+
+    color:#222;
+
+    margin-bottom:55px;
+
+}
+
+.sidebar .menu-btn{
+
+    width:72px;
+    height:72px;
+    margin-bottom:15px;
+
+    border:none;
+    background:transparent;
+    color:#b8b8b8;
+
+    cursor:pointer;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    transition:.25s;
+}
+
+.sidebar .menu-btn i{
+
+    font-size:22px;
+    margin-bottom:8px;
+
+}
+
+.sidebar .menu-btn:hover{
+
+    background:#30363C;
+    color:#fff;
+
+}
+.sidebar .active{
+
+    background:#FFC107;
+    color:#1b1b1b;
+    font-weight:bold;
+
+}
+
+/* ===========================
+        CONTEÚDO
+=========================== */
+
+.content{
+
+    flex:1;
+
+    padding:40px 55px;
+
+    background:#373C41;
+
+}
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.step{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.step span{
+
+    width:38px;
+    height:38px;
+
+    border-radius:50%;
+
+    background:#FFC400;
+
+    color:#222;
+
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.step h1{
+
+    font-size:34px;
+    font-weight:600;
+
+}
+
+.editar{
+
+    width:120px;
+    height:45px;
+
+    background:#FFC400;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.editar:hover{
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+        CARD
+=========================== */
+
+.card{
+
+    width:100%;
+
+    height:600px;
+
+    background:#262B30;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.30);
+
+}
+
+.card-header{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    margin-bottom:35px;
+
+}
+
+.title{
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#E8E8E8;
+
+}
+
+.formulario{
+
+    display:grid;
+
+    grid-template-columns:1fr 1px 1fr;
+
+    column-gap:45px;
+
+}
+
+.divider{
+
+    background:#50555A;
+
+    height:420px;
+
+}
+
+.left,
+.right{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.campo{
+
+    margin-bottom:25px;
+
+}
+
+.campo label{
+
+    display:block;
+
+    color:#C6C6C6;
+
+    font-size:14px;
+
+    margin-bottom:8px;
+
+}
+
+.campo input{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#ECECEC;
+
+    padding:0 15px;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+.campo input:focus{
+
+    box-shadow:0 0 0 2px #FFC400;
+
+}
+
+/*======================================
+            RODAPÉ
+======================================*/
+
+.bottom{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:30px;
+
+}
+
+.email{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#D8D8D8;
+
+    font-size:15px;
+
+}
+
+.email i{
+
+    width:38px;
+
+    height:38px;
+
+    border-radius:50%;
+
+    background:#FFC400;
+
+    color:#222;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/*======================================
+        BOTÃO AVANÇAR
+======================================*/
+
+.next{
+
+    width:210px;
+
+    height:58px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#1E2227;
+
+    color:#FFF;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.35);
+
+}
+
+.next:hover{
+
+    background:#FFC400;
+
+    color:#222;
+
+    transform:translateY(-2px);
+
+}
+
+.next i{
+
+    font-size:18px;
+
+}
+
+/*======================================
+        BOTÃO ATENDENTE
+======================================*/
+
+.atendente{
+
+    position:fixed;
+
+    left:22px;
+
+    bottom:22px;
+
+    width:155px;
+
+    height:48px;
+
+    border:none;
+
+    border-radius:28px;
+
+    background:#FFFFFF;
+
+    color:#222;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.30);
+
+    transition:.25s;
+
+}
+
+.atendente:hover{
+
+    background:#FFC400;
+
+}
+
+.atendente i{
+
+    font-size:18px;
+
+}
+
+/*======================================
+        AJUSTES FINOS
+======================================*/
+
+.card{
+
+    overflow:hidden;
+
+}
+
+.card-header{
+
+    padding-bottom:18px;
+
+    border-bottom:1px solid #454A4F;
+
+}
+
+.left .campo:last-child,
+.right .campo:last-child{
+
+    margin-bottom:0;
+
+}
+
+input{
+
+    transition:.2s;
+
+}
+
+input:hover{
+
+    background:#FFFFFF;
+
+}
+
+input::placeholder{
+
+    color:#9A9A9A;
+
+}
+
+button{
+
+    outline:none;
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+/*======================================
+        RESPONSIVO
+======================================*/
+
+@media (max-width:1200px){
+
+    body{
+
+        overflow:auto;
+
+    }
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .content{
+
+        padding:25px;
+
+    }
+
+    .header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+    }
+
+    .formulario{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .divider{
+
+        display:none;
+
+    }
+
+    .card{
+
+        height:auto;
+
+    }
+
+    .bottom{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        align-items:flex-start;
+
+    }
+
+    .next{
+
+        width:100%;
+
+    }
+
+}
+
+/*==================================
+      APARÊNCIA FIGMA
+==================================*/
+
+body{
+    background:#3A3F45;
+}
+
+/* Card principal */
+
+.card{
+    border:1px solid rgba(255,255,255,.05);
+}
+
+/* Linhas superiores */
+
+.card-header{
+
+    position:relative;
+
+    margin-bottom:45px;
+
+}
+
+.card-header::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-18px;
+
+    width:100%;
+
+    height:1px;
+
+    background:#565B61;
+
+}
+
+/* Títulos */
+
+.title{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#F4F4F4;
+
+    letter-spacing:.5px;
+
+}
+
+/* Campos */
+
+.campo{
+
+    position:relative;
+
+}
+
+.campo input{
+
+    background:#F5F5F5;
+
+    border-radius:6px;
+
+    height:48px;
+
+    box-shadow:inset 0 1px 3px rgba(0,0,0,.12);
+
+}
+
+.campo input:focus{
+
+    background:#FFF;
+
+}
+
+/* Espaçamentos */
+
+.left{
+
+    padding-right:25px;
+
+}
+
+.right{
+
+    padding-left:25px;
+
+}
+
+/* Divisão */
+
+.divider{
+
+    width:2px;
+
+    background:#5A5F65;
+
+    border-radius:20px;
+
+}
+
+/* Botão editar */
+
+.editar{
+
+    letter-spacing:.5px;
+
+    font-size:15px;
+
+}
+
+/* Botão avançar */
+
+.next{
+
+    background:#23272D;
+
+    border:1px solid #34393F;
+
+}
+
+.next:hover{
+
+    border-color:#FFC400;
+
+}
+
+/* Email */
+
+.email{
+
+    opacity:.9;
+
+}
+
+.email span{
+
+    letter-spacing:.3px;
+
+}
+
+/* Sidebar */
+
+.sidebar{
+
+    box-shadow:5px 0 20px rgba(0,0,0,.18);
+
+}
+
+.sidebar button{
+
+    position:relative;
+
+}
+
+.sidebar .active::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-12px;
+
+    width:5px;
+
+    height:45px;
+
+    background:#FFC400;
+
+    border-radius:10px;
+
+}
+
+/* Cantos arredondados iguais ao Figma */
+
+input,
+button,
+.card,
+.sidebar,
+.logo{
+
+    transition:.25s;
+
+}
